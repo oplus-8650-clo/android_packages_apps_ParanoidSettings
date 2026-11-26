@@ -221,4 +221,7 @@
     <string name="wifi_tether_connected_device_unknown_name">Unknown device</string>
     <string name="wifi_tether_connected_device_summary" translatable="false">%1$s \u2022 %2$s</string>
 
+    <string name="qqs_brightness_slider_title">Brightness slider in collapsed Quick Settings</string>
+    <string name="qqs_brightness_slider_summary">Show the brightness slider on the first swipe down</string>
+
 </resources>
