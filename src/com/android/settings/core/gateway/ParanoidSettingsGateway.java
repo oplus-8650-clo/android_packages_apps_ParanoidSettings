@@ -18,6 +18,7 @@
 package com.android.settings.core.gateway;
 
 import co.aospa.settings.display.DcDimmingSettings;
+import co.aospa.settings.display.DynamicIslandSettings;
 import co.aospa.settings.display.RefreshRateSettings;
 import co.aospa.settings.gestures.PowerButtonTorchSettings;
 import co.aospa.settings.sound.AdaptivePlaybackSoundSettings;
@@ -31,6 +32,7 @@ public class ParanoidSettingsGateway {
      */
     public static final String[] ENTRY_FRAGMENTS = {
         DcDimmingSettings.class.getName(),
+        DynamicIslandSettings.class.getName(),
         RefreshRateSettings.class.getName(),
         PowerButtonTorchSettings.class.getName(),
         AdaptivePlaybackSoundSettings.class.getName(),

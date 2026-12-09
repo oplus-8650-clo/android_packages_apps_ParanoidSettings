@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="dynamic_island_title">Dynamic Island</string>
+    <string name="dynamic_island_summary">Open live activities and controls from the status bar</string>
+    <string name="dynamic_island_use">Use Dynamic Island</string>
+    <string name="dynamic_island_activities">Live activities</string>
+    <string name="dynamic_island_media">Media playback</string>
+    <string name="dynamic_island_notifications">Calls and live updates</string>
+    <string name="dynamic_island_notifications_summary">Calls, sports scores, and other supported live notifications</string>
+    <string name="dynamic_island_system_events">Flashlight</string>
+    <string name="dynamic_island_system_events_summary">Show controls while the flashlight is on</string>
+    <string name="dynamic_island_landscape">Show in landscape</string>
+</resources>

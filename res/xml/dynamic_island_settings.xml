@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="dynamic_island_settings_screen"
+    android:title="@string/dynamic_island_title">
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="status_bar_show_dynamic_island"
+        android:persistent="false"
+        android:title="@string/dynamic_island_use"
+        settings:controller="co.aospa.settings.display.DynamicIslandPreferenceController" />
+
+    <PreferenceCategory
+        android:key="dynamic_island_activities"
+        android:title="@string/dynamic_island_activities">
+
+        <SwitchPreferenceCompat
+            android:key="dynamic_island_media"
+            android:dependency="status_bar_show_dynamic_island"
+            android:persistent="false"
+            android:title="@string/dynamic_island_media"
+            settings:controller="co.aospa.settings.display.DynamicIslandPreferenceController" />
+
+        <SwitchPreferenceCompat
+            android:key="dynamic_island_notifications"
+            android:dependency="status_bar_show_dynamic_island"
+            android:persistent="false"
+            android:title="@string/dynamic_island_notifications"
+            android:summary="@string/dynamic_island_notifications_summary"
+            settings:controller="co.aospa.settings.display.DynamicIslandPreferenceController" />
+
+        <SwitchPreferenceCompat
+            android:key="dynamic_island_system_events"
+            android:dependency="status_bar_show_dynamic_island"
+            android:persistent="false"
+            android:title="@string/dynamic_island_system_events"
+            android:summary="@string/dynamic_island_system_events_summary"
+            settings:controller="co.aospa.settings.display.DynamicIslandPreferenceController" />
+    </PreferenceCategory>
+
+    <SwitchPreferenceCompat
+        android:key="dynamic_island_landscape"
+        android:dependency="status_bar_show_dynamic_island"
+        android:persistent="false"
+        android:title="@string/dynamic_island_landscape"
+        settings:controller="co.aospa.settings.display.DynamicIslandPreferenceController" />
+</PreferenceScreen>
