@@ -227,4 +227,9 @@
     <string name="qs_brightness_slider_bottom_title">Brightness slider below Quick Settings tiles</string>
     <string name="qs_brightness_slider_bottom_summary">Applies to collapsed and expanded Quick Settings</string>
 
+    <!-- Full screen apps -->
+    <string name="display_cutout_force_fullscreen_title">Full screen apps</string>
+    <string name="display_cutout_force_fullscreen_summary">Use the cutout area in landscape fullscreen</string>
+    <string name="display_cutout_force_fullscreen_no_apps">No apps</string>
+    <string name="display_cutout_force_fullscreen_save_failed">Couldn’t save full screen setting</string>
 </resources>
