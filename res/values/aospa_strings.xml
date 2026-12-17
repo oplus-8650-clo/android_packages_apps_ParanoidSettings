@@ -234,6 +234,9 @@
     <string name="display_cutout_force_fullscreen_save_failed">Couldn’t save full screen setting</string>
 
     <!-- Private DNS -->
+    <string name="private_dns_disable_on_wifi_title">Disable for Wi-Fi</string>
+    <string name="private_dns_disable_on_wifi_summary">Use each Wi-Fi network’s DNS. Mobile data still uses Private DNS.</string>
+    <string name="private_dns_disabled_for_wifi">Off for Wi-Fi</string>
     <string name="vpn_enforce_dns_title">Disable for VPN</string>
     <string name="private_dns_disabled_for_vpn">Off for this VPN</string>
     <string name="vpn_enforce_dns_summary">Use the VPN’s DNS for apps connected through the VPN.</string>

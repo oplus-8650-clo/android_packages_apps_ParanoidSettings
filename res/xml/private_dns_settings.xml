@@ -27,6 +27,13 @@
         android:positiveButtonText="@string/save"
         android:negativeButtonText="@android:string/cancel" />
 
+    <co.aospa.framework.preference.GlobalSettingSwitchPreference
+        android:key="private_dns_disable_on_wifi"
+        android:title="@string/private_dns_disable_on_wifi_title"
+        android:order="15"
+        android:summary="@string/private_dns_disable_on_wifi_summary"
+        android:defaultValue="false" />
+
     <co.aospa.framework.preference.SecureSettingSwitchPreference
         android:key="vpn_enforce_dns"
         android:title="@string/vpn_enforce_dns_title"
